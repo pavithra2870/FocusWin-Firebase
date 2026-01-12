@@ -1,5 +1,7 @@
 # FocusWin + Spaces
 
+Try it out: https://focuswin-frontend.onrender.com/ (Mobile optimization on the way)
+
 FocusWin is a high-performance productivity platform that blends gamified habit tracking with enterprise-grade collaboration features. 
 
 Originally built as a personal task manager, the "Spaces" update transforms the application into a real-time collaborative environment where teams can manage shared goals, assign responsibilities, and visualize collective progress through a unified analytics dashboard.
